@@ -1,9 +1,9 @@
 # Melvara
 
-Reproductor de música para **tu propio servidor de Navidrome** (o compatible con Subsonic), para iPhone, iPad,
-CarPlay y Android. La app no incluye música: reproduce la que tienes en tu servidor.
+Reproductor de música para **tu propio servidor de Navidrome** (o compatible con Subsonic), para iPhone, iPad, Mac
+(con chip de Apple), CarPlay y Android. La app no incluye música: reproduce la que tienes en tu servidor.
 
-- **iPhone, iPad y CarPlay**: en la App Store.
+- **iPhone, iPad y CarPlay**: en la App Store. **Mac** con chip de Apple: en la Mac App Store (desde la 1.8).
 - **Android** (versión de prueba): descarga la APK en [Releases](https://github.com/xcrittpm/Melvara/releases).
 - **Melvara Server** (opcional, gratis y de código abierto), junto a tu Navidrome: búsqueda en Internet, listas de
   éxitos, lista de deseos, Social, escuchar en grupo, invitaciones e importaciones con la app cerrada →
@@ -18,10 +18,10 @@ CarPlay y Android. La app no incluye música: reproduce la que tienes en tu serv
 
 ## English
 
-Music player for **your own Navidrome server** (or any Subsonic-compatible server) on iPhone, iPad, CarPlay and
-Android. It doesn't include any music.
+Music player for **your own Navidrome server** (or any Subsonic-compatible server) on iPhone, iPad, Macs with Apple
+silicon, CarPlay and Android. It doesn't include any music.
 
-- iPhone, iPad and CarPlay: on the App Store. Android (beta): APK in
+- iPhone, iPad and CarPlay: on the App Store; Macs with Apple silicon: on the Mac App Store (from 1.8). Android (beta): APK in
   [Releases](https://github.com/xcrittpm/Melvara/releases).
 - Optional, free and open source: [Melvara Server](https://github.com/xcrittpm/Melvara-Server).
 - Support: [open an issue](https://github.com/xcrittpm/Melvara/issues) ·
