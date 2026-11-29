@@ -5,7 +5,7 @@
 <title>Melvara — Privacidad</title><link rel="stylesheet" href="style.css">
 </head>
 <body><main>
-<header><img src="icon.png" alt=""><div><h1>Privacidad</h1><div class="muted">Melvara · actualizada el 18 de noviembre de 2026</div></div></header>
+<header><img src="icon.png" alt=""><div><h1>Privacidad</h1><div class="muted">Melvara · actualizada el 29 de noviembre de 2026</div></div></header>
 <nav><a href="index.html">Soporte</a><a href="#en">English</a></nav>
 
 <p><strong>Melvara no recoge datos personales.</strong> No hay cuentas de Melvara, ni analíticas, ni publicidad, ni
@@ -19,6 +19,7 @@ seguimiento. Quien publica la app no recibe ningún dato tuyo.</p>
 <li><strong>ListenBrainz</strong>, solo si lo conectas con tu token: se envía lo que escuchas (título, artista, álbum y duración) a tu perfil de ListenBrainz.</li>
 <li><strong>LRCLIB</strong>, solo si activas las letras de respaldo (desactivado por defecto): se envían el título, el artista y el álbum de la canción para buscar su letra.</li>
 <li><strong>Apple (App Store)</strong>: para saber si hay una versión nueva de Melvara, la app consulta de vez en cuando la ficha pública de Melvara en la App Store (solo el número de la app y el país). No se envía nada tuyo.</li>
+<li><strong>GitHub</strong> (solo en Android): para saber si hay una versión nueva, la app consulta de vez en cuando la lista pública de versiones de Melvara en GitHub. No se envía nada tuyo.</li>
 </ul>
 
 <h2>Qué guarda Melvara Server (el de tu servidor)</h2>
@@ -32,9 +33,9 @@ seguimiento. Quien publica la app no recibe ningún dato tuyo.</p>
 </ul>
 <p>Tu perfil social (foto, a quién sigues, bloqueos) se guarda en tu Navidrome, en una playlist vacía de tu cuenta.</p>
 
-<h2>Qué se guarda en tu iPhone, iPad o Mac</h2>
+<h2>Qué se guarda en tu iPhone, iPad, Mac o Android</h2>
 <ul>
-<li>La dirección de tu servidor y tu usuario. La contraseña no se guarda: solo una clave derivada, en el llavero del dispositivo.</li>
+<li>La dirección de tu servidor y tu usuario. La contraseña no se guarda: solo una clave derivada, en el llavero del dispositivo (en Android, cifrada con una clave del almacén seguro del móvil).</li>
 <li>Las canciones que descargas, tu cola de reproducción, tus ajustes y una copia de tu biblioteca para que la app abra rápido.</li>
 </ul>
 <p>Todo eso se borra al eliminar la app.</p>
@@ -58,8 +59,8 @@ and the developer receives no data about you.</p>
 <li>To search outside your server and for the charts, Melvara Server asks Deezer, Apple Music, ListenBrainz or Last.fm (chosen by whoever runs it) for the search text or the country's chart only, never who is asking.</li>
 <li>Your social profile (photo, who you follow, blocks) is stored in your Navidrome, in an empty playlist in your account.</li>
 <li>Optional: <strong>Last.fm</strong> (only if you connect your profile: what you play is sent to your Last.fm account), <strong>ListenBrainz</strong> (only if you connect it with your token: what you play is sent to your ListenBrainz profile) and <strong>LRCLIB</strong> (off by default: song title, artist and album are sent to look up lyrics).</li>
-<li>To check whether a new version of Melvara is out, the app occasionally looks up Melvara's public App Store listing (only the app's number and the country). Nothing about you is sent.</li>
-<li>On your iPhone, iPad or Mac it keeps your server address and username (your password isn't stored, only a derived key in the Keychain), your downloads, queue and settings. Deleting the app removes them.</li>
+<li>To check whether a new version of Melvara is out, the app occasionally looks up Melvara's public App Store listing (only the app's number and the country); on Android, Melvara's public release list on GitHub. Nothing about you is sent.</li>
+<li>On your iPhone, iPad, Mac or Android device it keeps your server address and username (your password isn't stored, only a derived key in the Keychain, or encrypted with the Android Keystore), your downloads, queue and settings. Deleting the app removes them.</li>
 <li>Importing from Apple Music, Spotify or Plex reads song titles, artists, albums and years on the device to find them on your server; nothing is sent anywhere else.</li>
 <li>Contact: <a href="https://github.com/xcrittpm/Melvara/issues">GitHub issues</a>.</li>
 </ul>
